@@ -2,7 +2,7 @@
 
 Projekt dydaktyczny w Pythonie, który pokazuje wszystkie pięć zasad SOLID na jednym, prostym zadaniu: analizie zestawu pomiarów (dane: `2, 4, 6, 8`).
 
-To jest wersja Python projektu [solid-csharp](../solid-csharp). Każdy program robi dokładnie to samo co odpowiednik w C#, a kod i komentarze są przepisane tak, żeby oba repozytoria można było omawiać równolegle.
+To jest wersja Python projektu [solid-csharp](https://github.com/sulmar/solid-csharp). Każdy program robi dokładnie to samo co odpowiednik w C#, a kod i komentarze są przepisane tak, żeby oba repozytoria można było omawiać równolegle.
 
 Każda zasada ma dwa warianty:
 
